@@ -44,6 +44,7 @@ h1,h2{font-family:Unbounded,sans-serif;font-weight:600;color:var(--ink);text-wra
 .doc strong{color:var(--ink)}
 .date{font-size:15px}
 footer{padding-block:var(--s3) var(--s4)}
+footer span{flex-basis:100%}
 @media(max-width:640px){
 .hero{grid-template-columns:1fr;gap:var(--s3);padding-block:var(--s3) var(--s5)}
 .hero img{order:-1;width:min(100%,340px);justify-self:center}
